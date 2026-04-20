@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Food in the World</title>
+  <meta name="description" content="A simple five day meal plan with balanced meals across the main food groups." />
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --good: #166534;
+      --good-bg: #dcfce7;
+      --max: 900px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      padding: 24px 0 12px;
+    }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { margin: 0 0 12px; font-size: 2.2rem; }
+    .lead { margin: 0; color: var(--muted); max-width: 44rem; }
+    .pill {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      margin: 16px 0;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+    .days {
+      display: grid;
+      gap: 16px;
+    }
+    .meals {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .meals li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .meals li:last-child { border-bottom: 0; }
+    .tag {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 8px;
+      background: var(--good-bg);
+      color: var(--good);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+    @media (min-width: 760px) {
+      .grid.two { grid-template-columns: 1fr 1fr; }
+    }
+    footer {
+      color: var(--muted);
+      font-size: 0.95rem;
+      padding: 8px 0 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="pill">5 day meal plan</div>
+      <h1>Best Food in the World</h1>
+      <p class="lead">A simple five day meal plan designed to cover the main food groups, keep meals practical, and give a decent mix of protein, vegetables, fruit, grains, dairy, and healthy fats.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>How this plan is balanced</h2>
+        <div class="grid two">
+          <ul>
+            <li>Protein each day</li>
+            <li>Vegetables across lunch and dinner</li>
+            <li>Fruit built into snacks or breakfast</li>
+          </ul>
+          <ul>
+            <li>Whole grains or starchy carbs for energy</li>
+            <li>Dairy or dairy alternatives</li>
+            <li>Healthy fats from nuts, seeds, avocado, or olive oil</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="days">
+        <article class="card">
+          <h2>Day 1</h2>
+          <ul class="meals">
+            <li><strong>Breakfast:</strong> Greek yogurt, oats, berries, and almonds</li>
+            <li><strong>Lunch:</strong> Chicken wrap with lettuce, tomato, cucumber, and hummus</li>
+            <li><strong>Snack:</strong> Apple and peanut butter</li>
+            <li><strong>Dinner:</strong> Grilled fish, brown rice, and roasted broccoli with carrots</li>
+          </ul>
+          <div class="tag">Covers protein, dairy, fruit, veg, grains, healthy fats</div>
+        </article>
+
+        <article class="card">
+          <h2>Day 2</h2>
+          <ul class="meals">
+            <li><strong>Breakfast:</strong> Scrambled eggs on whole wheat toast with avocado</li>
+            <li><strong>Lunch:</strong> Lentil salad with peppers, spinach, feta, and olive oil dressing</li>
+            <li><strong>Snack:</strong> Banana and a handful of walnuts</li>
+            <li><strong>Dinner:</strong> Beef stir fry with mixed vegetables and noodles</li>
+          </ul>
+          <div class="tag">Good mix of legumes, leafy greens, protein, carbs, fats</div>
+        </article>
+
+        <article class="card">
+          <h2>Day 3</h2>
+          <ul class="meals">
+            <li><strong>Breakfast:</strong> Smoothie with milk, banana, spinach, oats, and chia seeds</li>
+            <li><strong>Lunch:</strong> Tuna pasta salad with peas, corn, and cherry tomatoes</li>
+            <li><strong>Snack:</strong> Carrot sticks with yogurt dip</li>
+            <li><strong>Dinner:</strong> Roast chicken, sweet potato, and green beans</li>
+          </ul>
+          <div class="tag">Practical day with strong veg coverage and easy prep</div>
+        </article>
+
+        <article class="card">
+          <h2>Day 4</h2>
+          <ul class="meals">
+            <li><strong>Breakfast:</strong> Cottage cheese with pineapple and sunflower seeds</li>
+            <li><strong>Lunch:</strong> Rice bowl with black beans, avocado, salsa, and grilled peppers</li>
+            <li><strong>Snack:</strong> Orange and a boiled egg</li>
+            <li><strong>Dinner:</strong> Baked salmon, quinoa, and a side salad</li>
+          </ul>
+          <div class="tag">Balanced with fish, legumes, fruit, grains, and healthy fats</div>
+        </article>
+
+        <article class="card">
+          <h2>Day 5</h2>
+          <ul class="meals">
+            <li><strong>Breakfast:</strong> Porridge with milk, sliced pear, and pumpkin seeds</li>
+            <li><strong>Lunch:</strong> Turkey sandwich on whole grain bread with cheese and salad</li>
+            <li><strong>Snack:</strong> Yogurt and mixed berries</li>
+            <li><strong>Dinner:</strong> Vegetable and chickpea curry with basmati rice</li>
+          </ul>
+          <div class="tag">Easy finish with fibre, protein, dairy, veg, and fruit</div>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>Useful tips</h2>
+        <ul>
+          <li>Swap proteins based on budget and preference, for example chicken, beans, eggs, fish, or tofu.</li>
+          <li>Batch cook grains and chopped vegetables to make the week easier.</li>
+          <li>Drink water through the day, and adjust portions based on age, activity, and goals.</li>
+          <li>If someone has allergies, medical conditions, or a specific health goal, the plan should be adjusted.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>This is a simple general meal plan for information purposes, not personalised medical or nutrition advice.</p>
+    </footer>
+  </div>
+</body>
+</html>
